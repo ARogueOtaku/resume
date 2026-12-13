@@ -2,8 +2,8 @@ import { WorkExperience } from "@/data/types";
 
 const experiences: WorkExperience[] = [
   {
-    position: "Senior Software Engineer",
-    employer: "LearningMate Solutions",
+    position: "Technical Lead",
+    employer: "Straive",
     location: "Kolkata",
     remote: false,
     contractor: false,
